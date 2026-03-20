@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🖨️ EmojiCut AI - 可爱贴纸打印机
+# AI 魔法贴纸机
 
-**使用 Gemini Nano Banana Pro 一键生成 LINE 风格贴纸表情包**
+**拍照/上传照片一键生成风格贴纸表情包**
 
 ![Cute Sticker Printer](https://img.shields.io/badge/AI-Gemini%20Pro-pink?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
@@ -11,7 +11,10 @@
 </div>
 
 ---
-
+基于# 克隆项目
+git clone https://github.com/Rayinf/EmojiCut.git
+cd EmojiCut
+修改
 ## ✨ 功能特点
 
 - 🎨 **AI 一键生成** - 上传角色图片，自动生成 16 张可爱贴纸
@@ -30,9 +33,7 @@
 ### 安装运行
 
 ```bash
-# 克隆项目
-git clone https://github.com/Rayinf/EmojiCut.git
-cd EmojiCut
+
 
 # 安装依赖
 npm install
